@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Excel临时文件
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# 日志文件
+*.log
+
+# 测试文件
+test/
+.pytest_cache/
+
+# 个人文件（保留示例）
+# 但允许示例文件
+!订单管理.xlsx
